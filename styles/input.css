@@ -1,0 +1,17 @@
+input, textarea {
+    height: 3rem;
+    border-radius: .5rem;
+    background-color: var(--input-base);
+    border: 1px solid var(--input-stroke);
+    padding: .8rem 1rem;
+
+    font: var(--text-body-md);
+    color: var(--text-body);
+}
+
+.input-wrapper, .textarea-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: .75rem;
+  flex: 1;
+}

@@ -1,0 +1,260 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --font-family-leckerli: "Leckerli One", cursive;
+  --text-logo: 400 2.5rem/1 var(--font-family-leckerli);
+
+  --font-family-baloo: "Baloo 2", sans-serif;
+  --text-heading-md: 700 1.75rem/1 var(--font-family-baloo);
+  --text-heading-sm: 700 1.125rem/1 var(--font-family-baloo);
+
+  --font-family-open-sans: "Open Sans", sans-serif;
+  --text-body-md: 300 1rem/1 var(--font-family-open-sans);
+  --text-body-sm: 300 .875rem/1 var(--font-family-open-sans);
+  --text-body-xs: 300 .75rem/1 var(--font-family-open-sans);
+
+  /* brand */
+  --brand-light: #59B2FF;
+  --brand-mid: #3487CF;
+  --brand-dark: #1D6FB6;
+
+  /* accent colors */
+  --purple: #B259FF;
+  --fuschia: #FF59F9;
+  --pink: #FF598B;
+  --orange: #FF8B59;
+  --yellow: #FFCD59;
+  --lime: #E1FF59;
+  --green: #59FF91;
+  --cyan: #59FFF9;
+  --navy: #6A59FF;
+
+  /* feedback */
+  --danger: #FF5959;
+
+  /* input */
+  --input-base: #1C1F21;
+  --input-stroke: #363B40;
+  --input-placeholder: #869198;
+
+  /* shape */
+  --shape-background: #131516;
+  --shape-body: #212427;
+  --shape-button: #2D3136;
+  --shape-hover: #383D42;
+
+  /* text */
+  --text-body: #C8CDD0;
+  --text-heading: #F9F9F9;
+}
+
+.section-header {
+  margin-top: 3rem;
+  margin-bottom: 1.5rem;
+  font: var(--text-heading-sm);
+  color: var(--text-heading);
+  display: flex;
+  align-items: center;
+  gap: .75rem;
+}
+
+section {
+  margin-bottom: 3rem;
+}
+
+.content-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+textarea {
+  height: 8.5rem;
+}
+
+.circle-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.border-content {
+  border-radius: 50%;
+  height: 2.5rem;
+  width: 2.5rem;
+  background-color: var(--shape-button);
+ 
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.customize-section-wrapper {
+  display: flex;
+  gap: .75rem;
+}
+
+.color-content {
+  width: 2rem;
+  height: 2rem;
+  border-radius: 50%;
+}
+
+.card-wrapper {
+  /* padding: .2rem; */
+  border-radius: .5rem;
+  background-color: var(--shape-button);
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  & p {
+    padding: .5rem;
+  }
+}
+
+.text-sbt {
+  margin-top: 2rem;
+  margin-bottom: 1rem;
+}
+
+.main-card-wrapper {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  align-items: center;
+  gap: 1rem;
+}
+
+.card-wrapper input[type="radio"] {
+  display: none;
+}
+
+.card-wrapper label {
+  display: flex;
+  border-radius: .5rem;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  border: 2px solid var(--shape-button)
+}
+
+.card-wrapper label img {
+  margin-bottom: 0.5rem;
+}
+
+.card-wrapper label p {
+  margin: 0;
+
+  text-align: center;
+}
+
+/* Contorno azul quando selecionado */
+.card-wrapper input[type="radio"]:checked + label {
+  border-color: #007bff; /* azul */
+}
+
+.select-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: .5rem;
+  border-radius: .5rem;
+  height: 2.5rem;
+  width: 8rem;
+  cursor: pointer;
+  border: 2px solid var(--shape-button);
+  background-color: var(--shape-button);
+}
+
+.error {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+  color: var(--danger);
+}
+
+hr {
+  border: 1px solid var(--input-placeholder);
+}
+
+.footer-items {
+  margin-top: 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+/* escondendo o input */
+.checkbox-wrapper input[type="checkbox"] {
+  display: none;
+}
+
+/* caixinha base */
+.checkbox-wrapper .checkbox-image {
+  width: 20px;
+  height: 20px;
+  border: 1px solid var(--input-stroke);
+  border-radius: 4px;
+  background-color: var(--input-base);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.3s;
+  background-size: 14px 14px;
+  background-position: center;
+  background-repeat: no-repeat;
+  margin-right: .5rem;
+}
+
+.checkbox-wrapper span strong {
+  color: var(--brand-light);
+  cursor: pointer;
+}
+
+/* quando marcado → mostra o ícone */
+.checkbox-wrapper input[type="checkbox"]:checked + .checkbox-image {
+  background-color: var(--brand-light);
+  border: 0.5px solid var(--brand-light); 
+  background-image: url("../assets/icons/checkbox-checked.svg");
+}
+
+/* alinhamento do texto */
+.checkbox-wrapper label {
+  display: flex;
+  align-items: center;
+  gap: .5rem;
+  cursor: pointer;
+}
+
+footer {
+  display: flex;
+  flex-direction: column;
+}
+
+.footer-action {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 3rem;
+}
+
+.send-buttom {
+  background-color: var(--brand-dark);
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+  justify-content: center;
+  border-radius: .5rem;
+
+  width: 11rem;
+  height: 3rem;
+  cursor: pointer;
+
+}
